@@ -1,0 +1,25 @@
+
+.app-title {
+  color: rgb(10, 10, 10);
+  text-align: center;
+  font-size: 40px; /* Overrides the default font size */
+  margin-bottom: 20px; /* Adjusts the bottom margin */
+}
+
+
+.name{
+    text-align: left;
+}
+
+.date-text{
+    text-align: center;
+    font-weight: bold;
+}
+
+.header {
+    margin: auto;
+    border: none;
+    border-radius: 10px;
+    align-items: center; /* Optional: Vertically center the items */
+    justify-content: space-around; /* Optional: Distributes space evenly */
+}

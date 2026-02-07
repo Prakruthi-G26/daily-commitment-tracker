@@ -1,0 +1,73 @@
+
+.warning {
+  color: yellow;
+  font-size: 20px;
+  text-align: center;
+}
+
+.error{
+  color: #fc0606;
+  text-align: center;
+  font-weight: bold;
+  font-size: 20px;
+}
+.form{
+  background: rgba(255, 255, 255, 0.4);
+  margin: 60px;
+  border: none; 
+  border-radius: 15px;
+  align-content: center;
+  padding: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.label{
+  font-size: 0.95rem;
+  margin-bottom: 16px;
+  color: #1f2937;
+  text-shadow: 1px 2px 0.2rem rgba(0, 0, 0, 00.2);
+}
+
+.input, .effort{
+  background: #f9fafb;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 0.95rem;
+}
+
+.form label, .form input, .form select{
+  display: block;
+}
+.btn{
+  background-color: rgb(255, 1, 234);
+  display: block;
+  margin: auto;
+  width: 150px;
+  height: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 5px;
+  padding: 0.3rem;
+  color: white;
+}
+
+.heading{
+  text-align: center;
+  background-color: transparent;
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+  border: none;
+}
+
+.container{
+  background: rgba(255, 255, 255, 0.75);
+  margin: 20px;
+  border: none; 
+  border-radius: 15px;
+  align-content: center;
+  padding: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}

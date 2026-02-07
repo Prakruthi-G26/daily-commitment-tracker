@@ -1,0 +1,19 @@
+.reflection-box{
+  background: rgba(255, 255, 255, 0.4);
+  margin: 60px;
+  border: none; 
+  border-radius: 15px;
+  align-content: center;
+  padding: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.lock-message{
+    color: brown;
+    margin-left: 30px;
+}
+
+.reflection, .text-box{
+    margin-left: 30px;
+}
